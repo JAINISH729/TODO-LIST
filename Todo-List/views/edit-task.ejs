@@ -1,0 +1,42 @@
+<%- include("partials/header") %>
+
+<div class="form-container">
+<div class="form-box">
+
+    
+    <% if(task){ %>
+        
+        <h2>Edit Task</h2>
+        
+        <form method="POST" action="/update">
+            
+            <input type="hidden" name="id" value="<%= task.id %>">
+            
+            <input type="text" name="title" value="<%= task.title %>"><br><br>
+            
+            <textarea name="description"><%= task.description %></textarea><br><br>
+
+            <select name="priority">
+                <option <%= task.priority=="Low"?"selected":"" %>>Low</option>
+                <option <%= task.priority=="Medium"?"selected":"" %>>Medium</option>
+                <option <%= task.priority=="High"?"selected":"" %>>High</option>
+            </select><br><br>
+            
+            <select name="status">
+                <option <%= task.status=="Pending"?"selected":"" %>>Pending</option>
+                <option <%= task.status=="In Progress"?"selected":"" %>>In Progress</option>
+                <option <%= task.status=="Completed"?"selected":"" %>>Completed</option>
+            </select><br><br>
+            
+            <button class="btn">Update Task</button>
+            
+        </form>
+        <br><br>
+        <a href="/" >Home</a>
+        
+        <% } %>
+        
+        </div>
+</div>
+
+<%- include("partials/footer") %>
