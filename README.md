@@ -37,7 +37,7 @@ It allows users to manage daily tasks with a simple and clean interface.
   * Actions (Edit / Delete)
 
 📸 **Screenshot: Dashboard (Empty)**
-<img width="1918" height="572" alt="Screenshot 2026-05-13 215706" src="https://github.com/user-attachments/assets/6968a5e0-737b-4f5d-b3f6-ec061c1691cf" />
+<img width="1918" height="572" alt="Screenshot 2026-05-13 215706" src="https://github.com/user-attachments/assets/a1df6bff-fc70-4f57-8d0d-bba36d6ff225" />
 
 ---
 
@@ -52,8 +52,7 @@ It allows users to manage daily tasks with a simple and clean interface.
   * Status
 
 📸 **Screenshot: Add Task Page**
-<img width="1031" height="732" alt="Screenshot 2026-05-14 213333" src="https://github.com/user-attachments/assets/b4b912b2-f540-4c89-bfbc-0c3e89fa4cf0" />
-
+<img width="1031" height="732" alt="Screenshot 2026-05-14 213333" src="https://github.com/user-attachments/assets/fd8df7ba-d599-41aa-b3e4-49ad561e2066" />
 
 ---
 
@@ -63,8 +62,7 @@ It allows users to manage daily tasks with a simple and clean interface.
 * Status displayed using badge
 
 📸 **Screenshot: Dashboard (With Data)**
-<img width="1918" height="417" alt="Screenshot 2026-05-14 213432" src="https://github.com/user-attachments/assets/d1702798-dd49-4e92-a85f-a140b5fdeb45" />
-
+<img width="1918" height="417" alt="Screenshot 2026-05-14 213432" src="https://github.com/user-attachments/assets/278584f3-7fb0-4e89-89fc-8e719c574ee8" />
 
 ---
 
@@ -78,7 +76,7 @@ It allows users to manage daily tasks with a simple and clean interface.
   * Status
 
 📸 **Screenshot: Edit Task Page**
-<img width="1547" height="850" alt="Screenshot 2026-05-14 213537" src="https://github.com/user-attachments/assets/f851be89-9714-4606-a64b-7c0c5c51a303" />
+<img width="1547" height="850" alt="Screenshot 2026-05-14 213537" src="https://github.com/user-attachments/assets/8fe3a66e-571b-443a-8536-a6921824ad05" />
 
 ---
 
